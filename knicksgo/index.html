@@ -186,13 +186,13 @@ main[lang=zh-Hans] .hero-n small{font-family:"Gasoek One","Noto Sans SC",sans-se
 /* 표지 : 얼굴을 크게 채우고, 글은 먹 테두리와 검은 판 위에 올려 또렷하게 */
 @media(max-width:899.9px){.cover .art{overflow:visible;margin-bottom:max(-15vw,-9svh);background:none;clip-path:inset(-40px -100vw -17svh -100vw)}.cover .art svg{height:100%;right:0;bottom:0}main[lang=ja] .cover .art{margin-bottom:-2vw}
 .card.cover{overflow-x:hidden}.cover .say{position:relative;z-index:1;padding:0 18px 84px}.cover .langs{z-index:2}
-.card.cover h1{-webkit-text-stroke:min(2.6vw,12px) var(--ink);paint-order:stroke fill;position:relative;z-index:1;margin:0 0 -.02em 2px}
+.card.cover h1{position:relative;z-index:1;margin:0 0 -.02em 2px}
 .deco .card.cover .say p{max-width:none;margin:0!important;background:var(--ink);padding:0 16px}
 .deco .card.cover .say h1+p{padding-top:14px}.deco .card.cover .say .lead{padding-top:6px}.deco .card.cover .say h1+.lead{padding-top:15px}.deco .card.cover .say .from{padding-top:8px;padding-bottom:14px;color:var(--yellow)}}
 @media(max-width:899.9px) and (max-height:700px){.cover .say{padding-bottom:74px}.deco .card.cover .say p{font-size:14.5px;line-height:1.5}.deco .card.cover .say .sub{font-size:17px}.deco .card.cover .say .from{font-size:13.5px;padding-bottom:11px}}
 @media(min-width:900px){.cover .art{position:absolute;inset:0}.cover .art svg{right:2%;height:94%;top:1%;bottom:auto}
 .cover .say{margin-top:auto;position:relative;padding:0 30px 96px}
-.card.cover h1{font-size:min(12.4vw,25svh);-webkit-text-stroke:min(1.5vw,16px) var(--ink);paint-order:stroke fill;position:relative;z-index:1;margin-bottom:-.02em}
+.card.cover h1{font-size:min(12.4vw,25svh);position:relative;z-index:1;margin-bottom:-.02em}
 [lang=en] .card.cover h1,[lang=zh-Hans] .card.cover h1{font-size:min(8.6vw,16svh)}[lang=ja] .card.cover h1{font-size:min(7vw,14svh)}
 .deco .card.cover .say p{width:min(400px,40vw);max-width:none;margin:0!important;background:var(--ink);padding:0 20px}
 .deco .card.cover .say h1+p{padding-top:17px}.deco .card.cover .say .lead{padding-top:8px}.deco .card.cover .say h1+.lead{padding-top:17px}.deco .card.cover .say .from{padding-top:10px;padding-bottom:17px;color:var(--yellow)}}
@@ -257,6 +257,8 @@ main[lang=zh-Hans] .hero-n small{font-family:"Gasoek One","Noto Sans SC",sans-se
 .ride .sunh{left:auto;right:9%;bottom:44%;width:min(56vw,30svh);aspect-ratio:1;border-radius:50%;background:var(--yellow);transform:translateY(calc(var(--i,0)*70%))}@media(min-width:900px){.ride .sunh{width:min(18vw,34svh)}}
 @media(min-width:900px) and (max-height:760px){.flow .art{flex-basis:220px}.full .say{padding-top:12px;padding-bottom:76px}}
 @media(max-height:700px){.jeju .walk{width:70cqh;margin-left:-35cqh}}
+/* 이름 뒤 털만 배경색으로 */
+@media(max-width:899.9px){.cover .say::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:-3vw;bottom:0;background:linear-gradient(rgba(91,53,224,0),rgba(91,53,224,.62) 9vw,rgba(91,53,224,.94) 17vw,rgb(91,53,224) 24vw)}main[lang=ja] .cover .say::before{top:-9vw}main[lang=en] .cover .say::before{top:-4vw}}
 </style>
 </head>
 <body class="deco">
